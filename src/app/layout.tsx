@@ -33,7 +33,7 @@ const jetBrainsMono = JetBrains_Mono({
 });
 
 export const generateMetadata = async (): Promise<Metadata> => {
-  const host = headers().get('host');
+  const host = (await headers()).get('host');
   const baseURL = `${protocol}://${host || vercelURL}`;
   const siteName = `${fullName} Professional Résumé for Astronomy and Astrophysics`;
   const title = `${fullName} | Astronomy and Astrophysics | Résumé`;

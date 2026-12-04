@@ -1,4 +1,9 @@
-import * as radixColors from '@radix-ui/colors';
+import { createRequire } from 'node:module';
+
+const radixColors = createRequire(
+  process.cwd() + '/package.json'
+)('@radix-ui/colors') as typeof import('@radix-ui/colors');
+
 import type { Config } from 'tailwindcss';
 import plugin from 'tailwindcss/plugin';
 import resumeConfig from './edit-me/config/resumeConfig';
