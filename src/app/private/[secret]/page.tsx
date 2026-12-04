@@ -11,8 +11,12 @@ import { Header } from '../../../components/Header/Header';
 
 const privateKey = process.env.PRIVATE_KEY;
 
-const Page: React.FC<PageProps> = async ({ params }) => {
-  const { secret } = params;
+const Page = async ({
+  params,
+}: {
+  params: Promise<{ secret: string }>;
+}) => {
+  const { secret } = await params;
 
   if (secret !== privateKey) {
     return notFound();
