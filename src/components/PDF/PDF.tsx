@@ -1,5 +1,5 @@
 /* eslint-disable jsx-a11y/alt-text */
-import { PrivateField, additionalInfo, allSkills, personal } from '@content';
+import { PrivateField, additionalInfo, personal } from '@content';
 import {
   Document,
   Font,
@@ -19,6 +19,7 @@ import {
   fullName,
   sortedAchievements,
   sortedProfessionalExperiences,
+  sortedSkills,
 } from '../../helpers/utils';
 import { BuildingColumns } from './Icons/BuildingColumns';
 import { Calendar } from './Icons/Calendar';
@@ -28,7 +29,6 @@ import { CircleGraduationCap } from './Icons/CircleGraduationCap';
 import { CircleIdCard } from './Icons/CircleIdCard';
 import { CirclePaintbrush } from './Icons/CirclePaintbrush';
 import { CircleUser } from './Icons/CircleUser';
-import { Star } from './Icons/Star';
 import { htmlRenderers } from './htmlRenderers';
 
 const theme = resumeConfig.pdfTheme;
@@ -171,11 +171,6 @@ const styles = StyleSheet.create({
     marginRight: spacers[1],
     width: fontSizes.m,
   },
-  sectionHeadingStars: {
-    alignItems: 'center',
-    display: 'flex',
-    flexDirection: 'row',
-  },
   sectionParagraph: {
     fontWeight: 400,
     margin: 0,
@@ -278,6 +273,11 @@ const PDF: React.FC<PDFProps> = ({ privateInformation }) => {
                 <Text style={styles.bold}>Location:</Text>
                 <Text>&nbsp;{personal.location}</Text>
               </View>
+              <Html {...htmlProps}>
+                {'<p>Academic website: <a href="https://danehkar.net/">danehkar.net</a></p>' +
+                  '<p>Software: <a href="https://danehkar.github.io/">danehkar.github.io</a></p>' +
+                  '<p>ORCID: <a href="https://orcid.org/0000-0003-4552-5997">0000-0003-4552-5997</a></p>'}
+              </Html>
               {privateInformation?.map((privateField) => (
                 <View key={privateField._id}>
                   <Text style={styles.bold}>{privateField.label}:&nbsp;</Text>
@@ -290,16 +290,9 @@ const PDF: React.FC<PDFProps> = ({ privateInformation }) => {
                 <CircleCheck size={fontSizes.m} />
                 <Text>Skills &amp; Expertise</Text>
               </View>
-              {allSkills.map((skill, skillIndex) => (
+              {sortedSkills.map((skill) => (
                 <View key={skill._id}>
                   <View style={styles.itemHeading}>
-                    <View style={styles.sectionHeadingStars}>
-                      {Array.from(Array(allSkills.length - skillIndex)).map(
-                        (star, starIndex) => (
-                          <Star key={starIndex} size={fontSizes.xxs} />
-                        ),
-                      )}
-                    </View>
                     <Text style={styles.bold}>{skill.title}</Text>
                   </View>
                   <Html {...htmlProps}>{skill.body.html}</Html>
@@ -328,7 +321,7 @@ const PDF: React.FC<PDFProps> = ({ privateInformation }) => {
                     {professionalExperience.startDate}—
                     {professionalExperience.endDate
                       ? professionalExperience.endDate
-                      : 'Current'}
+                      : 'Present'}
                   </Text>
                 </View>
                 <Html {...htmlProps}>{professionalExperience.body.html}</Html>
@@ -365,6 +358,12 @@ const PDF: React.FC<PDFProps> = ({ privateInformation }) => {
               stylesheet={{
                 ...htmlProps.stylesheet,
                 p: { marginBottom: spacers[1] },
+                h3: {
+                  fontSize: fontSizes.s,
+                  fontWeight: 700,
+                  marginTop: spacers[3],
+                  marginBottom: spacers[1],
+                },
               }}
             >
               {additionalInfo.body.html}

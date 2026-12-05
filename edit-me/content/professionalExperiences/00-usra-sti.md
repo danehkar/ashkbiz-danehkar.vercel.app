@@ -1,7 +1,7 @@
 ---
-title: Scientist
+title: Scientist (Astronomy)
 organization: USRA/STI
-startDate: June 2022
+startDate: '2025'
 ---
 
-Support NASA's Interagency Implementation and Advanced Concepts Team (IMPACT).
+Supports NASA's Interagency Implementation and Advanced Concepts Team (IMPACT) through scientific software development, AI-assisted modernization of astrophysical codes, astronomical data discovery, and the benchmarking and scientific validation of AI agents.

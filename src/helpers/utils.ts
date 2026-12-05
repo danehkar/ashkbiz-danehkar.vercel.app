@@ -1,6 +1,7 @@
 import {
   allAchievements,
   allProfessionalExperiences,
+  allSkills,
   personal,
 } from '@content';
 
@@ -19,3 +20,7 @@ export const sortedAchievements = allAchievements.sort((a, b) => {
   const bOrderNumber = parseInt(b._raw.sourceFileName.replace(/^\D+/g, ''));
   return aOrderNumber - bOrderNumber;
 });
+
+export const sortedSkills = [...allSkills].sort((a, b) =>
+  a._raw.sourceFileName.localeCompare(b._raw.sourceFileName),
+);

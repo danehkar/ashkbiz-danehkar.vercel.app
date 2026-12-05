@@ -35,9 +35,9 @@ const jetBrainsMono = JetBrains_Mono({
 export const generateMetadata = async (): Promise<Metadata> => {
   const host = (await headers()).get('host');
   const baseURL = `${protocol}://${host || vercelURL}`;
-  const siteName = `${fullName} Professional Résumé for Astronomy and Astrophysics`;
-  const title = `${fullName} | Astronomy and Astrophysics | Résumé`;
-  const description = `${fullName} Professional Résumé for Astronomy and Astrophysics on the Vercel Cloud Platform.`;
+  const siteName = `${fullName} | Professional Résumé`;
+  const title = `${fullName} – Astrophysicist and Research Scientist`;
+  const description = `Professional résumé of ${fullName}, a research scientist specializing in astrophysics, scientific computing, and artificial intelligence for astronomy.`;
 
   return {
     metadataBase: new URL(baseURL),
@@ -46,7 +46,17 @@ export const generateMetadata = async (): Promise<Metadata> => {
     creator: fullName,
     description,
     generator: 'Next.js',
-    keywords: ['resume', fullName, 'next.js', 'pdf'],
+    keywords: [
+      fullName,
+      'astrophysics',
+      'astronomy',
+      'black holes',
+      'computational astrophysics',
+      'scientific software',
+      'artificial intelligence',
+      'astroinformatics',
+    ],
+    alternates: { canonical: 'https://ashkbiz-danehkar.vercel.app/' },
     openGraph: {
       type: 'profile',
       firstName: personal.givenName,
@@ -54,12 +64,12 @@ export const generateMetadata = async (): Promise<Metadata> => {
       title,
       description,
       siteName,
-      url: baseURL,
+      url: 'https://ashkbiz-danehkar.vercel.app/',
     },
     title,
     twitter: {
-      site: siteName,
-      creator: fullName,
+      site: '@danehkar',
+      creator: '@danehkar',
       description,
       title,
     },

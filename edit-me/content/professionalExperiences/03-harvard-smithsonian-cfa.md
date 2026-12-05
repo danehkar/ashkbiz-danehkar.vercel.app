@@ -1,8 +1,8 @@
 ---
-title: Postdoc Fellow
+title: Postdoctoral Fellow
 organization: Harvard-Smithsonian Center for Astrophysics
 startDate: September 2015
 endDate: December 2018
 ---
 
-Studied X-ray observations of AGN and symbiotic stars, analyzed Hubble images of ionized nebulae, and conducted Bayesian spectral analysis.
+Studied active galactic nuclei, accreting compact objects, and ionized nebulae through X-ray spectroscopy, multiwavelength observations, Hubble imaging, and Bayesian spectral analysis.

@@ -23,7 +23,7 @@ const ProfessionalItem: React.FC<ProfessionalExperience> = ({
 
       <div className="mt-1 font-medium tracking-wide">
         <FontAwesomeIcon className="mr-2" icon={faCalendar} />
-        {startDate}–{!endDate ? 'Current' : endDate}
+        {startDate}–{!endDate ? 'Present' : endDate}
       </div>
 
       <Prose html={body.html} />

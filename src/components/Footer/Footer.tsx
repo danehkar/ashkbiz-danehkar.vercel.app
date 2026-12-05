@@ -11,7 +11,7 @@ export const Footer: React.FC = () => {
       <div className="container text-center">
         {links && (
           <div className="flex justify-center">
-            <div className="grid grid-flow-col gap-2">
+            <div className="flex flex-wrap justify-center gap-2">
               {links.map((link) => (
                 <ButtonLink
                   className="h-12 w-12 rounded-full p-0"
@@ -19,7 +19,7 @@ export const Footer: React.FC = () => {
                   key={link.title}
                 >
                   <span className="sr-only">
-                    {personal.givenName} on {link.title}
+                    {personal.givenName} – {link.title}
                   </span>
                   <FontAwesomeIcon aria-hidden icon={link.icon} size="lg" />
                 </ButtonLink>

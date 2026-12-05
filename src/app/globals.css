@@ -6,6 +6,12 @@
   a {
     @apply underline decoration-accent-9 decoration-solid decoration-2 underline-offset-2 transition-colors duration-300 hocus:decoration-inherit;
   }
+  .prose h3 {
+    @apply mt-8 mb-3 text-xl font-bold text-neutral-12 first:mt-0;
+  }
+  .prose p + p {
+    @apply mt-3;
+  }
   .prose code {
     @apply rounded-md bg-neutral-1 px-2 font-mono font-medium;
   }
