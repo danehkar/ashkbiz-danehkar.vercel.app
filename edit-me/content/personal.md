@@ -6,7 +6,7 @@ location: Huntsville, Alabama, USA
 twitterUsername: danehkar
 ---
 
-Ashkbiz Danehkar is a Scientist (Astronomy) at the [Science and Technology Institute](https://sti.usra.edu/) of the [Universities Space Research Association](https://www.usra.edu/) (USRA) in Huntsville, Alabama, supporting NASA's ODSI initiative in AI foundation models and LLMs.
+Ashkbiz Danehkar is a Scientist (Astronomy) at the [Science and Technology Institute](https://sti.usra.edu/) of the [Universities Space Research Association](https://www.usra.edu/) (USRA) in Huntsville, Alabama, supporting NASA's ODSI initiative through AI foundation models and LLMs.
 
 His research combines multiwavelength observations, numerical simulations, photoionization modeling, and statistical analysis to study black hole accretion, active galactic nuclei, galactic feedback, and ionized astrophysical plasmas. His recent work focuses on scientific software modernization and the development and evaluation of AI agents for astronomical data discovery.
 
