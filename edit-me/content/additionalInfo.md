@@ -18,7 +18,7 @@ title: Research and Scientific Contributions
 - [AstroAKD-Bench](https://github.com/NASA-IMPACT/astroakd-bench) — benchmarking framework for astronomical data-search agents.
 - [AtomNeb](https://github.com/atomneb/AtomNeb-py) — atomic data libraries for ionized astrophysical nebulae.
 - [pyEQUIB](https://github.com/equib/pyEQUIB) — plasma diagnostics and chemical abundance analysis in Python.
-- [MPI_XSTAR](https://doi.org/10.1088/1538-3873/aa9dff) — MPI-based parallelization of the XSTAR photoionization program.
+- [MPI_XSTAR](https://github.com/xstarkit/MPI_XSTAR) — MPI-based parallelization of the XSTAR photoionization program.
 
 [Scientific software portfolio](https://danehkar.github.io/)
 
