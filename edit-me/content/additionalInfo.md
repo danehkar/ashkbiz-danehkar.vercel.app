@@ -7,9 +7,9 @@ title: Research and Scientific Contributions
 - **High-Energy Astrophysics:** Accreting compact objects, X-ray binaries, and tidal disruption events.
 - **Black Holes and AGN:** Black hole spins, accretion disks, ultrafast outflows, and relativistic jets.
 - **Galactic Feedback:** Galactic superwinds, superbubbles, star formation, and the Fermi and eROSITA bubbles.
-- **Interstellar Medium:** Planetary nebulae, chemical abundances, plasma diagnostics, and photoionization.
-- **Computational Astrophysics:** Hydrodynamic simulations, radiative transfer, and numerical modeling.
-- **Scientific Computing and AI for Astronomy:** Scientific software, astronomical data discovery, AI agents, and benchmarking.
+- **Interstellar Medium:** Planetary nebulae, chemical abundances, and plasma diagnostics.
+- **Computational Astrophysics:** Hydrodynamic simulations and photoionization modeling.
+- **Scientific Computing and AI for Astronomy:** Scientific software, astronomical data discovery, and AI agents.
 
 ### Selected Scientific Software
 
@@ -39,7 +39,7 @@ title: Research and Scientific Contributions
 - A. Danehkar, S. Silich, E. C. Herenz, and G. Östlin, 2024. Disentangling the X-ray variability in the Lyman continuum emitter Haro 11. *Astronomy & Astrophysics*, 689, A333.
 - A. Danehkar, M. S. Oey, and W. J. Gray, 2022. Catastrophic Cooling in Superwinds. III. Nonequilibrium Photoionization. *The Astrophysical Journal*, 937, 68.
 - A. Danehkar, 2022. Morpho-kinematic Properties of Wolf-Rayet Planetary Nebulae. *The Astrophysical Journal Supplement Series*, 260, 14.
-- A. Danehkar, M. A. Nowak, J. C. Lee, and R. K. Smith, 2018. [MPI_XSTAR: MPI-based Parallelization of the XSTAR Photoionization Program](https://doi.org/10.1088/1538-3873/aa9dff). *Publications of the Astronomical Society of the Pacific*, 130, 024501.
+- A. Danehkar, M. A. Nowak, J. C. Lee, and R. K. Smith, 2018. MPI_XSTAR: MPI-based Parallelization of the XSTAR Photoionization Program. *Publications of the Astronomical Society of the Pacific*, 130, 024501.
 
 [Complete list of refereed publications](https://danehkar.net/publications/refereed-papers/)
 

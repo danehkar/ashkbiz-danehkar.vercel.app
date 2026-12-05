@@ -4,4 +4,4 @@ organization: USRA/STI
 startDate: '2025'
 ---
 
-Supports NASA's Interagency Implementation and Advanced Concepts Team (IMPACT) through scientific software development, AI-assisted modernization of astrophysical codes, astronomical data discovery, and the benchmarking and scientific validation of AI agents.
+Supports NASA's Office of Data Science and Informatics (ODSI) through astronomical data discovery, the benchmarking and scientific validation of AI agents, AI-assisted modernization of astrophysical codes, and scientific software development.
